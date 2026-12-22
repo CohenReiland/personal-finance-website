@@ -1,0 +1,2 @@
+# Leave Angular templates out of the language stats
+*.html linguist-detectable=false
